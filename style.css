@@ -39,7 +39,7 @@ nav{
     height: 22px;
 }
 .nav-child3{
-    display: flex;
+    display: none;
 }
 #dp-id{
     
